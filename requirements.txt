@@ -1,0 +1,5 @@
+google-genai
+faster-whisper
+pillow
+numpy
+python-dotenv

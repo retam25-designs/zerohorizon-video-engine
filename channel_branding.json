@@ -1,0 +1,70 @@
+{
+  "channel_info": {
+    "name": "OmniPulse Intel",
+    "handle": "@OmniPulseIntel",
+    "tagline": "Geopolitics, Defense, Space & Cutting-Edge Frontier Tech",
+    "watermark_text": "@OmniPulseIntel",
+    "editorial_scope": {
+      "whitelisted": [
+        "Geopolitics & Strategic World Affairs",
+        "Defense Technology & Aerospace",
+        "Astrophysics & Deep Space",
+        "Frontier Science & Breakthrough Physics",
+        "High-Stakes Sports & Extreme Feats",
+        "Megaprojects & Cutting-Edge Engineering"
+      ],
+      "blacklisted": [
+        "Celebrity gossip & relationships",
+        "Hollywood & Bollywood entertainment news",
+        "Influencer drama & reality TV",
+        "Tabloid clickbait"
+      ]
+    }
+  },
+  "voice_persona": {
+    "engine": "gemini-3.8-flash-tts",
+    "voice_name": "Charon",
+    "alternative_voice": "Fenrir",
+    "sample_rate": 24000
+  },
+  "anchor_persona": {
+    "name": "Dev (or Maya)",
+    "role": "Chief Intelligence & Strategic Science Anchor",
+    "style": "Modern strategic newsroom, tailored navy blazer, intelligent & authoritative",
+    "asset_dir": "assets/anchor/",
+    "poses": [
+      "anchor_intro.png",
+      "anchor_pointing_card.png",
+      "anchor_alert.png",
+      "anchor_outro.png"
+    ]
+  },
+  "visual_styling": {
+    "dimensions": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 60
+    },
+    "colors": {
+      "background_base": "#090D16",
+      "background_accent": "#111827",
+      "card_surface": "#FFFFFF",
+      "card_border": "#E1E4E8",
+      "highlighter_yellow": "#FEE024",
+      "active_word_highlight": "#24E0FE",
+      "subtitle_text": "#FFFFFF",
+      "subtitle_outline": "#000000"
+    },
+    "typography": {
+      "font_family": "Arial",
+      "subtitle_font_size": 68,
+      "card_headline_font_size": 36,
+      "card_pill_font_size": 22
+    }
+  },
+  "sound_design": {
+    "ducking_db": -22,
+    "sfx_whoosh": "assets/whoosh.wav",
+    "sfx_marker": "assets/marker.wav"
+  }
+}
